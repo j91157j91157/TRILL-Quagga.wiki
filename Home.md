@@ -30,7 +30,7 @@ router isis TEST
         net 00.1234.abcd.5678.00
 
 trill instance br0
-trill nickname 8787
+trill nickname 8763
 trill nickname priority 20
 
 interface eth0
@@ -39,4 +39,4 @@ interface eth0
 interface eth1
         trill router trill TEST
 ```
-※這裡要注意的是interface只需填入RBridge與RBridge之間的port名稱，與host那端連接的interface不需填入。
+※interface只需填入RBridge與RBridge之間的port名稱，與host連接的interface不需填入。
